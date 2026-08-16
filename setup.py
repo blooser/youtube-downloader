@@ -34,7 +34,7 @@ setup (
         "console_scripts": ["youtube-downloader = youtubedownloader:main"]
     },
     install_requires = [
-        "PySide2<=5.15.1",
+        "PySide6",
         "lz4",
         "sqlalchemy",
         "beautifulsoup4",
