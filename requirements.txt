@@ -2,6 +2,6 @@ beautifulsoup4==4.9.1
 lz4==3.0.2
 PySide2==5.15.0
 shiboken2==5.15.0
-soupsieve==2.0.1
+soupsieve==2.9
 SQLAlchemy==1.3.18
 youtube-dl
